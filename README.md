@@ -56,24 +56,22 @@
 ### iPad
 
 <p align="center">
-  <img src="images/ipad-welcome.png" width="90%" alt="Welcome screen on iPad">
-</p>
-<p align="center">
-  <img src="images/ipad-editor.png" width="90%" alt="File explorer and editor on iPad">
-</p>
-<p align="center">
-  <img src="images/ipad-emulator.png" width="90%" alt="Editor with the web emulator beside it on iPad">
+  <img src="images/ipad-welcome.png" width="602" alt="Welcome screen on iPad">
+  <img src="images/ipad-editor.png" width="602" alt="File explorer and editor on iPad">
+  <img src="images/ipad-emulator.png" width="602" alt="Editor with the web emulator beside it on iPad">
 </p>
 
 ### Phone
 
-| Welcome | Editor | Terminal | Explorer |
-|:---:|:---:|:---:|:---:|
-| <img src="images/phone-welcome.png" width="200" alt="Welcome screen"> | <img src="images/phone-editor.png" width="200" alt="Code editor"> | <img src="images/phone-terminal.png" width="200" alt="Terminal output"> | <img src="images/phone-explorer.png" width="200" alt="File explorer"> |
-
-| Languages | SSH remotes | Web emulator | Emulator tab |
-|:---:|:---:|:---:|:---:|
-| <img src="images/phone-languages.png" width="200" alt="Language installer"> | <img src="images/phone-ssh.png" width="200" alt="SSH connection form"> | <img src="images/phone-emulator.png" width="200" alt="Web page in the iPhone 13 frame"> | <img src="images/phone-emulator-tab.png" width="200" alt="Welcome screen with the Emulator tab"> |
+<p align="center">
+  <img src="images/phone-welcome.png" width="217" alt="Welcome screen">
+  <img src="images/phone-editor.png" width="217" alt="Code editor">
+  <img src="images/phone-terminal.png" width="217" alt="Terminal output">
+  <img src="images/phone-explorer.png" width="217" alt="File explorer">
+  <img src="images/phone-languages.png" width="217" alt="Language installer">
+  <img src="images/phone-ssh.png" width="217" alt="SSH connection form">
+  <img src="images/phone-emulator.png" width="217" alt="Web page in the iPhone 13 frame">
+</p>
 
 ---
 
